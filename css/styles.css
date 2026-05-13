@@ -1,0 +1,490 @@
+
+* {
+
+  margin: 0;
+  padding: 0;
+
+
+}
+
+
+
+
+
+
+body {
+
+  
+  min-height: 800px;
+  
+  display: flex;
+  gap: 40px;
+
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+
+
+}
+
+video {
+
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+  margin-top: 40px;
+  margin-bottom: 90px;
+
+  height: 80%;
+  width: 80%;
+
+  padding-bottom: 60px;
+
+
+
+}
+
+.indexPicFlex{
+
+
+  padding-left: 30px;
+  padding-right: 30px;
+
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  height: 100%;
+  width: 100%;
+
+  margin-left: auto;
+  margin-right: auto;
+
+
+
+
+  }
+
+
+
+
+.indexPic{
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  gap: 20px;
+
+  margin-bottom: 40px;
+
+  padding-top: 30px;
+
+
+
+
+
+
+  
+}
+
+
+#firstblock {
+
+  background-color:beige;
+
+  height: 100%;
+  width: 100%;
+
+  margin-left: 50px;
+  margin-right: 50px;
+
+
+}
+
+#secondblock {
+
+  background-color:white;
+
+  height: 100%;
+  width: 100%;
+
+  margin-left: 50px;
+  margin-right: 50px;
+
+  margin-top: 50px;
+  margin-bottom: 50px;
+
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+
+  
+}
+
+#thirdblock {
+
+  background-color: rgba(255, 255, 255, 0.818);
+
+  height: 100%;
+  width: 100%;
+
+  margin-left: 50px;
+  margin-right: 50px;
+
+}
+
+
+
+.MainMessageBlock {
+
+  padding-top: 25px;
+  margin-left: 25px;
+  margin-right: 25px;
+  font-size: 80px;
+  line-height: 85px;
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+
+
+}
+
+.MainMessageSub {
+
+  padding-top: 25px;
+  font-size: 55px;
+  line-height: 60px;
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-left: 25px;
+  margin-right: 25px;
+
+}
+
+
+
+.theatrecopy {
+
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+
+  padding-left: 30px;
+  padding-right: 30px;
+
+  padding-bottom: 30px;
+
+  padding-top: 30px;
+
+  font-size: 48px;
+  line-height: 53px;
+  text-align: left;
+
+  margin-top: 30px;
+
+  margin-left: 35px;
+  margin-right: 35px;
+  color: black;
+
+}
+
+
+.span {
+  color: yellow;
+  font-weight: bolder;
+}
+
+.footer {
+  
+  padding: 50px;
+  text-align: center;
+  font-size: 38px;
+  background-color: rgba(0, 0, 0, 0.484);
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
+  width: 100%;
+}
+
+.footertext {
+
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 0px) and (max-width: 1000px) {
+
+  #videoMobileView {
+
+    background-color:white;
+  
+    height: 100%;
+    width: 100%;
+  
+    margin-left: 50px;
+    margin-right: 50px;
+  
+    margin-top: 50px;
+    margin-bottom: 50px;
+  
+    padding-top: 20px;
+    padding-bottom: 20px;
+  
+  
+    
+  }
+  
+  #videoDeskView {
+  
+    display: none;
+    
+  
+    
+  }
+  
+
+
+
+
+
+  .MainMessageSub {
+
+    padding-top: 25px;
+    font-size: 45px;
+    line-height: 50px;
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-left: 25px;
+    margin-right: 25px;
+  
+  }
+
+  video {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-top: 40px;
+    margin-bottom: 90px;
+
+    height: 80%;
+    width: 80%;
+
+    padding-bottom: 60px;
+
+
+
+  }
+
+
+.span {
+  color: yellow;
+  font-weight: bolder;
+}
+
+
+  .indexPic{
+
+
+    height: 80%;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-top: 30px;
+
+
+
+  }
+
+
+  .theatrecopy {
+
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+  
+    padding-left: 30px;
+    padding-right: 30px;
+
+    padding-top: 30px;
+
+    padding-bottom: 30px;
+
+    font-size: 54px;
+    line-height: 68px;
+      text-align: left;
+  
+    margin-left: 35px;
+    margin-right: 35px;
+    color: black;
+  
+  }
+
+  .footer {
+  
+    padding: 50px;
+    text-align: center;
+    font-size: 48px;
+    background-color: tan;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .footertext {
+  
+    color: black;
+  }
+
+
+
+}
+  
+@media screen and (min-width: 1024px) {
+
+
+
+
+  .indexPic{
+
+
+  padding-left: 30px;
+  padding-right: 30px;
+
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  height: 50%;
+  width: 50%;
+
+  margin-left: auto;
+  margin-right: auto;
+
+
+
+
+  }
+
+  .indexPicFlex{
+
+
+    padding-left: 30px;
+    padding-right: 30px;
+  
+    padding-top: 30px;
+    padding-bottom: 30px;
+  
+    height: 50%;
+    width: 50%;
+  
+    margin-left: auto;
+    margin-right: auto;
+    float: left;
+  
+  
+  
+    }
+
+    #videoDeskView {
+
+      background-color:white;
+    
+      height: 100%;
+      width: 100%;
+    
+      margin-left: 50px;
+      margin-right: 50px;
+    
+      margin-top: 50px;
+      margin-bottom: 50px;
+    
+      padding-top: 20px;
+      padding-bottom: 20px;
+    
+    
+      
+    }
+
+    #videoMobileView {
+
+      display: none;
+
+    }
+
+  video {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-top: 40px;
+    margin-bottom: 90px;
+
+    height: 40%;
+    width: 40%;
+
+    padding-bottom: 60px;
+
+
+
+  }
+
+  video2 {
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-top: 40px;
+    margin-bottom: 90px;
+
+    height: 40%;
+    width: 40%;
+
+    padding-bottom: 60px;
+
+
+
+  }
+
+  .theatrecopy {
+
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+  
+    padding-left: 30px;
+    padding-right: 30px;
+  
+    padding-bottom: 30px;
+  
+    margin-top: 30px;
+  
+    font-size: 24px;
+    line-height: 34px;
+    text-align: left;
+  
+    margin-top: 30px;
+  
+    margin-left: 35px;
+    margin-right: 35px;
+    color: black;
+  
+  }
+  
+
+
+}
+
+
+
+
+
